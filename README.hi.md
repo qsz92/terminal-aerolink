@@ -88,4 +88,5 @@ limit संदेश के साथ `HTTP:402` = सब कुछ सही �
 - [Aerolink](https://aerolink.lat)
 - [OpenCode (डेस्कटॉप)](https://opencode.ai/download)
 - [Hermes Agent](https://hermes-agent.nousresearch.com)
-- [OrcaRouter (मुफ़्त मॉडल)](https://orcarouter.ai)
+- [Flow VPN](https://floweb.club)
+- [Antarctic Wallet (विदेशी कार्ड)](https://t.me/antarctic_wallet_bot/app?startapp=ref_ba0fa13bee)

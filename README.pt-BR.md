@@ -88,4 +88,5 @@ curl -sS -w '\nHTTP:%{http_code}\n' https://cgapi.aerolink.lat/responses -H 'Aut
 - [Aerolink](https://aerolink.lat)
 - [OpenCode (desktop)](https://opencode.ai/download)
 - [Hermes Agent](https://hermes-agent.nousresearch.com)
-- [OrcaRouter (modelos gratuitos)](https://orcarouter.ai)
+- [Flow VPN](https://floweb.club)
+- [Antarctic Wallet (cartões estrangeiros)](https://t.me/antarctic_wallet_bot/app?startapp=ref_ba0fa13bee)
