@@ -1,3 +1,5 @@
+🌐 🇷🇺 [Русский](README.md) | 🇬🇧 [English](README.en.md) | 🇪🇸 [Español](README.es.md) | 🇧🇷 [Português (Brasil)](README.pt-BR.md) | 🇮🇩 [Bahasa Indonesia](README.id.md) | 🇮🇳 [हिन्दी](README.hi.md)
+
 # Aerolink — все команды из видео (macOS и Windows)
 
 > **Важно:** для Aerolink нужны **ДВА** разных адреса:
