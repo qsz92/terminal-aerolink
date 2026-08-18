@@ -1,12 +1,14 @@
 🌐 🇷🇺 [Русский](README.md) | 🇬🇧 [English](README.en.md) | 🇪🇸 [Español](README.es.md) | 🇧🇷 [Português (Brasil)](README.pt-BR.md) | 🇮🇩 [Bahasa Indonesia](README.id.md) | 🇮🇳 [हिन्दी](README.hi.md)
 
-# Aerolink — все команды из видео (macOS и Windows)
+- [OpenCode — Claude + GPT вместе (рекомендуется)](#opencode--claude--gpt-вместе-рекомендуется)
+- [OpenCode — только Claude](#opencode--только-claude)
+- [OpenCode — только GPT](#opencode--только-gpt)
+- [Hermes Agent — Claude](#hermes-agent--claude)
+- [Hermes Agent — GPT](#hermes-agent--gpt)
+- [Проверка (обе системы)](#проверка-обе-системы)
+- [Частые ошибки](#частые-ошибки)
 
-> **Важно:** для Aerolink нужны **ДВА** разных адреса:
-> - Claude (Anthropic): `https://capi.aerolink.lat`
-> - GPT (OpenAI/Responses): `https://cgapi.aerolink.lat`
->
-> Перед любой командой — **вставь ключ** в OpenCode: Настройки → Провайдеры → Anthropic (и OpenAI) → вставить ключ от Aerolink.
+# Aerolink — все команды из видео (macOS и Windows)
 
 ## OpenCode — Claude + GPT вместе (рекомендуется)
 
@@ -138,7 +140,7 @@ New-Item -ItemType Directory -Force -Path "$HOME\.config\opencode" | Out-Null
 1. Настройки → Providers → Custom Endpoints → New endpoint
 2. Заполнить:
    - **Provider ID:** любой (например `aerolink-claude`)
-   - **Endpoint URL:** `https://capi.aerolink.lat` ⚠️ без `/v1`
+   - **Endpoint URL:** `https://capi.aerolink.lat`
    - **Default Model:** `claude-opus-5`
    - **API Key:** твой ключ от Aerolink
    - **Context:** Auto
@@ -149,7 +151,7 @@ New-Item -ItemType Directory -Force -Path "$HOME\.config\opencode" | Out-Null
 1. Custom Endpoints → New endpoint
 2. Заполнить:
    - **Provider ID:** `aerolink-gpt`
-   - **Endpoint URL:** `https://cgapi.aerolink.lat` ⚠️ без `/v1`
+   - **Endpoint URL:** `https://cgapi.aerolink.lat`
    - **Default Model:** `gpt-5.6-sol`
    - **API Key:** твой ключ
    - **Context:** Auto
@@ -185,12 +187,9 @@ curl -sS -w '\nHTTP:%{http_code}\n' https://cgapi.aerolink.lat/responses -H 'Aut
 | `402 Payment Required` | $5 в 5-часовом окне кончились | Жди ресета или пополни |
 | Hermes `403` на GPT | Не установлен transport | Выполни `hermes config set providers.aerolink-gpt.transport codex_responses` |
 
-## Бонус: чистый терминал (macOS)
+## Полезные ссылки
 
-Убрать `Last login` и ошибку brew из шапки Terminal:
-
-```bash
-touch ~/.hushlogin
-cat ~/.zprofile          # сначала посмотри что там
-sed -i '' '2d' ~/.zprofile  # удалит строку с ошибкой brew, если она вторая
-```
+- [Aerolink](https://aerolink.lat)
+- [OpenCode (desktop)](https://opencode.ai/download)
+- [Hermes Agent](https://hermes-agent.nousresearch.com)
+- [OrcaRouter (бесплатные модели)](https://orcarouter.ai)

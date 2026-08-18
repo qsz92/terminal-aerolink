@@ -1,12 +1,12 @@
 🌐 🇷🇺 [Русский](README.md) | 🇬🇧 [English](README.en.md) | 🇪🇸 [Español](README.es.md) | 🇧🇷 [Português (Brasil)](README.pt-BR.md) | 🇮🇩 [Bahasa Indonesia](README.id.md) | 🇮🇳 [हिन्दी](README.hi.md)
 
-# Aerolink — todos os comandos do vídeo (macOS e Windows)
+- [OpenCode — Claude + GPT juntos (recomendado)](#opencode--claude--gpt-juntos-recomendado)
+- [Hermes Agent — Claude](#hermes-agent--claude)
+- [Hermes Agent — GPT](#hermes-agent--gpt)
+- [Verificação (ambos os sistemas)](#verificação-ambos-os-sistemas)
+- [Erros comuns](#erros-comuns)
 
-> **Importante:** o Aerolink tem DOIS endpoints diferentes:
-> - Claude (Anthropic): `https://capi.aerolink.lat`
-> - GPT (OpenAI/Responses): `https://cgapi.aerolink.lat`
->
-> Antes de qualquer comando — cole sua chave no OpenCode: Settings → Providers → Anthropic (e OpenAI) → cole sua chave do Aerolink.
+# Aerolink — todos os comandos do vídeo (macOS e Windows)
 
 ## OpenCode — Claude + GPT juntos (recomendado)
 
@@ -46,13 +46,13 @@ Depois — reinicie o OpenCode por completo (Cmd+Q / feche a janela no Windows).
 ## Hermes Agent — Claude
 
 1. Settings → Providers → Custom Endpoints → New endpoint
-2. Preencha: Provider ID — qualquer um (ex.: `aerolink-claude`); Endpoint URL — `https://capi.aerolink.lat` ⚠️ sem `/v1`; Default Model — `claude-opus-5`; API Key — sua chave; Context — Auto
+2. Preencha: Provider ID — qualquer um (ex.: `aerolink-claude`); Endpoint URL — `https://capi.aerolink.lat`; Default Model — `claude-opus-5`; API Key — sua chave; Context — Auto
 3. Save → reinicie o Hermes → escolha o modelo do provedor
 
 ## Hermes Agent — GPT
 
 1. Custom Endpoints → New endpoint
-2. Preencha: Provider ID — `aerolink-gpt`; Endpoint URL — `https://cgapi.aerolink.lat` ⚠️ sem `/v1`; Default Model — `gpt-5.6-sol`; API Key — sua chave; Context — Auto
+2. Preencha: Provider ID — `aerolink-gpt`; Endpoint URL — `https://cgapi.aerolink.lat`; Default Model — `gpt-5.6-sol`; API Key — sua chave; Context — Auto
 3. Save
 4. No terminal (Terminal no macOS, PowerShell no Windows):
 
@@ -83,10 +83,9 @@ curl -sS -w '\nHTTP:%{http_code}\n' https://cgapi.aerolink.lat/responses -H 'Aut
 | `402 Payment Required` | Os $5 da janela de 5 horas acabaram | Espere o reset ou recarregue |
 | Hermes `403` no GPT | transport não configurado | Rode `hermes config set providers.aerolink-gpt.transport codex_responses` |
 
-## Bônus: terminal limpo sem last login (macOS)
+## Links úteis
 
-```bash
-touch ~/.hushlogin
-cat ~/.zprofile          # primeiro veja o que tem
-sed -i '' '2d' ~/.zprofile  # apaga a linha com o erro do brew se for a segunda
-```
+- [Aerolink](https://aerolink.lat)
+- [OpenCode (desktop)](https://opencode.ai/download)
+- [Hermes Agent](https://hermes-agent.nousresearch.com)
+- [OrcaRouter (modelos gratuitos)](https://orcarouter.ai)

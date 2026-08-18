@@ -1,12 +1,12 @@
 🌐 🇷🇺 [Русский](README.md) | 🇬🇧 [English](README.en.md) | 🇪🇸 [Español](README.es.md) | 🇧🇷 [Português (Brasil)](README.pt-BR.md) | 🇮🇩 [Bahasa Indonesia](README.id.md) | 🇮🇳 [हिन्दी](README.hi.md)
 
-# Aerolink — वीडियो के सभी कमांड (macOS और Windows)
+- [OpenCode — Claude + GPT एक साथ (अनुशंसित)](#opencode--claude--gpt-एक-साथ-अनुशंसित)
+- [Hermes Agent — Claude](#hermes-agent--claude)
+- [Hermes Agent — GPT](#hermes-agent--gpt)
+- [जाँच (दोनों सिस्टम)](#जाँच-दोनों-सिस्टम)
+- [आम एरर](#आम-एरर)
 
-> **ज़रूरी:** Aerolink के दो अलग-अलग endpoint हैं:
-> - Claude (Anthropic): `https://capi.aerolink.lat`
-> - GPT (OpenAI/Responses): `https://cgapi.aerolink.lat`
->
-> किसी भी कमांड से पहले — OpenCode में अपनी key डालें: Settings → Providers → Anthropic (और OpenAI) → अपनी Aerolink key पेस्ट करें।
+# Aerolink — वीडियो के सभी कमांड (macOS और Windows)
 
 ## OpenCode — Claude + GPT एक साथ (अनुशंसित)
 
@@ -46,13 +46,13 @@ New-Item -ItemType Directory -Force -Path "$HOME\.config\opencode" | Out-Null
 ## Hermes Agent — Claude
 
 1. Settings → Providers → Custom Endpoints → New endpoint
-2. भरें: Provider ID — कोई भी (जैसे `aerolink-claude`); Endpoint URL — `https://capi.aerolink.lat` ⚠️ बिना `/v1`; Default Model — `claude-opus-5`; API Key — आपकी key; Context — Auto
+2. भरें: Provider ID — कोई भी (जैसे `aerolink-claude`); Endpoint URL — `https://capi.aerolink.lat`; Default Model — `claude-opus-5`; API Key — आपकी key; Context — Auto
 3. Save → Hermes restart करें → provider का मॉडल चुनें
 
 ## Hermes Agent — GPT
 
 1. Custom Endpoints → New endpoint
-2. भरें: Provider ID — `aerolink-gpt`; Endpoint URL — `https://cgapi.aerolink.lat` ⚠️ बिना `/v1`; Default Model — `gpt-5.6-sol`; API Key — आपकी key; Context — Auto
+2. भरें: Provider ID — `aerolink-gpt`; Endpoint URL — `https://cgapi.aerolink.lat`; Default Model — `gpt-5.6-sol`; API Key — आपकी key; Context — Auto
 3. Save
 4. टर्मिनल में (macOS में Terminal, Windows में PowerShell):
 
@@ -83,10 +83,9 @@ limit संदेश के साथ `HTTP:402` = सब कुछ सही �
 | `402 Payment Required` | 5 घंटे की विंडो के $5 खत्म | रीसेट का इंतज़ार करें या top up करें |
 | GPT पर Hermes `403` | transport सेट नहीं है | `hermes config set providers.aerolink-gpt.transport codex_responses` चलाएँ |
 
-## बोनस: last login के बिना साफ़ टर्मिनल (macOS)
+## उपयोगी लिंक
 
-```bash
-touch ~/.hushlogin
-cat ~/.zprofile          # पहले देखें क्या है
-sed -i '' '2d' ~/.zprofile  # अगर दूसरी लाइन में brew की एरर है तो वो हटा देगा
-```
+- [Aerolink](https://aerolink.lat)
+- [OpenCode (डेस्कटॉप)](https://opencode.ai/download)
+- [Hermes Agent](https://hermes-agent.nousresearch.com)
+- [OrcaRouter (मुफ़्त मॉडल)](https://orcarouter.ai)
